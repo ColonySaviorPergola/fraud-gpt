@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/eWr1JiOgU8iAcvltD">
+  <a href="https://share.google/4i6inam3Ov447AxIR">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-B71C1C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF5350" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most fraud-detection tools are black boxes. **This guide teaches you how to use 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/eWr1JiOgU8iAcvltD">
+  <a href="https://share.google/4i6inam3Ov447AxIR">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-B71C1C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF5350" alt="Start the Guide" />
   </a>
 </div>
@@ -239,7 +239,7 @@ Yes — starts from workflow.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/eWr1JiOgU8iAcvltD">
+  <a href="https://share.google/4i6inam3Ov447AxIR">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-B71C1C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF5350" alt="Open the Guide" />
   </a>
 </div>
